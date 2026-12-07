@@ -1,0 +1,13 @@
+{
+  "/messages": {
+    "get": {
+      "messages": [
+        {"name": "listener", "message": "hello"},
+        {"name": "22obebad", "message": "signal received"}
+      ]
+    },
+    "post": {
+      "status": "ok"
+    }
+  }
+}
